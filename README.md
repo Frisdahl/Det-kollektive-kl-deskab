@@ -1,16 +1,25 @@
-# React + Vite
+# Det Kollektive Klædeskab
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A self-initiated redesign concept for Det Kollektive Klædeskab, a Danish clothing-library membership where members borrow clothes instead of buying them. The concept was not delivered to the client. The copy is in Danish.
 
-Currently, two official plugins are available:
+Work in progress: the public pages are done; the admin area (products, blog posts, gift cards) is a front-end prototype with no backend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Pages
 
-## React Compiler
+- **Public:** home, how it works, about, stores, membership, gift cards, products, FAQ, contact, cancel membership, and legal pages
+- **Admin prototype:** login, dashboard, products, items, gift cards and new blog post
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Design
 
-## Expanding the Oxlint configuration
+A warm taupe palette defined once as Tailwind v4 theme tokens and used through semantic classes (`bg-surface`, `text-heading`, `border-divider`), with a step slider and image carousel built as small reusable components.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Stack
+
+React, Vite, Tailwind CSS 4, Framer Motion, React Router, Lucide icons.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
